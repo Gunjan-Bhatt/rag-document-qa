@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.chroma/
+data/documents/*
+!data/documents/.gitkeep
+.ipynb_checkpoints/
